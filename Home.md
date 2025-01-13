@@ -4,7 +4,7 @@
 Ribosomal proteins are conserved proteins that are well suited for sequence comparison on large evolutionary scales (i.e.
 from species to phyla).
 
-Since our [initial publication](https://academic.oup.com/mbe/article/33/8/2170/2579323), riboDB is a database gathering high-quality sequences of 93 families of proteins linked to the structure and function of the ribosome of *Bacteria* and *Bacteria*
+Since our [initial publication](https://academic.oup.com/mbe/article/33/8/2170/2579323), riboDB is a database gathering high-quality sequences of 93 families of proteins linked to the structure and function of the ribosome of *Bacteria* and *Bacteria*. Note that due to the us1 domain (a conserved domain occurring in a wide range of RNA associated proteins) the us1 protein is absent.
 
 This [ribodb web-site](https://ribodb.univ-lyon1.fr)  is the interface to query this database and get a relevant dataset adapted to specific phylogenomics studies.
 
