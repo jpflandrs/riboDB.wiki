@@ -20,8 +20,9 @@ RiboDB currently contains also the rDNA if available in the genomes. In the comm
 
 ***
 
-The riboDB DB (nov 2024) contains data from 254,984 genomes (2262 _Archaea_, 252,722 _Bacteria_) and 15,282,163 sequences corresponding to 23,858 species of _Bacteria_ and 938 of _Archaea_. 
+__The riboDB DB (nov 2024) contains data from 254,984 genomes (2262 _Archaea_, 252,722 _Bacteria_) and 15,282,163 sequences corresponding to 23,858 species of _Bacteria_ and 938 of _Archaea_. __
 
+***
 ## Extraction or statistic
 
 ### Extraction
