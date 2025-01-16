@@ -66,10 +66,11 @@ When a genome is said Representative _and_ belonging to a Type-Strain, this is t
 
 #### The QUERY
 
-Any word of fragment of word of more than 4 letters may be used as a query
+Any word of fragment of word *of more than 4 letters* may be used as a query
 The query must be one-ligned ad separators are spaces (white spaces) like here:
-``Esch Staphylococcus_aureus Methanohalo``
-In this exemple we are looking for a given species ``Staphylococcus_aureus``(mind the "_" inside the names) or fragments of the nomenclature.
+``Esch Staphylococcus_aureus Methanohalo`` (so `Èsch` does not work !)
+In this exemple we are looking for a given species ``Staphylococcus_aureus``(mind the "_" inside the names) or fragments of the nomenclature. This is tricky :`Ènterobacter_` is "all the species of" but `Ènterobacter` is much larger because of `Enterobacteriaceae`...
+
 The query is possible with or within:
 
 1) Species name : ``Methanohalophilus_euhalobius``
@@ -116,5 +117,4 @@ Here within the COMMENTARY line:
 
 ### Statistics
 
-In fact the results are similar, except that extraction not being done, upload will give nothing.
-This function will be improoved.
+In fact the use is similar, but instead to extract the sequences the output is a statistics of the number of selected targets for each genome found. The presence-absence matrix is available, download it !
