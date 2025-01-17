@@ -66,9 +66,9 @@ When a genome is said Representative _and_ belonging to a Type-Strain, this is t
 
 #### The QUERY
 
-Any word of fragment of word *of more than 4 letters* may be used as a query
+Any word of fragment of word *of equal or more than 4 letters* may be used as a query
 The query must be one-ligned ad separators are spaces (white spaces) like here:
-``Esch Staphylococcus_aureus Methanohalo`` (so `Èsch` does not work !)
+``Esch Staphylococcus_aureus Methanohalo`` 
 In this exemple we are looking for a given species ``Staphylococcus_aureus``(mind the "_" inside the names) or fragments of the nomenclature. This is tricky :`Ènterobacter_` is "all the species of" but `Ènterobacter` is much larger because of `Enterobacteriaceae`...
 
 The query is possible with or within:
