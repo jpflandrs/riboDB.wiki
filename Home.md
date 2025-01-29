@@ -118,3 +118,4 @@ Here within the COMMENTARY line:
 ### Statistics
 
 In fact the use is similar, but instead to extract the sequences the output is a statistics of the number of selected targets for each genome found. The presence-absence matrix is available, download it !
+But these data may be different of the __biological__ reality: the matrix content is heavily depending on the sequencing/assembly/annotation process and the marginally on the RiboDB construction process despite our efforts. 
