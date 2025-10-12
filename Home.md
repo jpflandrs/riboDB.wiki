@@ -110,7 +110,7 @@ Here within the COMMENTARY line:
 
 1) ``Escherichia_coli`` : Species name (``Genus_species`` [``_subsp._subspecies`` or ``_pv._pathovar`` or ``_bv._biovar``])
 2) ``K_12substr.MG1655`` : Strain identifyer (collection...)
-3) ``R#E#C``: #quality#quality... the declared quality of the genomes are R (reference/representative), T (type-strain), E (in Ensembl!), C (complete genome) S (Scaffold) U (not declared or low quality)
+3) ``R#E#G``: #quality#quality... the declared quality of the genomes are R (reference/representative), T (type-strain), E (in Ensembl!), G (complete genome) S (Scaffold) U (not declared or low quality) and C (chromosome)
 4) ``GCF_000005845.2`` : NCBI unique Id for the genome
 5) ``NC_000913.3`` : Locus and version or contig Id and version.
 6) ``C[3452959..3453270]``: Position in the genome (or in contig, C means complementary)
