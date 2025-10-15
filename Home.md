@@ -10,9 +10,8 @@ This [ribodb web-site](https://ribodb.univ-lyon1.fr)  is the interface to query 
 
 ## History
 This site is a new version of the previous site "*RiboDB : a prokaryotic ribosomal components DataBase*" hosted at the same URL.
-The previous version was written in Python3 and uses CGI. But the CGI module is "*deprecated since version 3.11, removed in version 3.13*" so the need to refresh the site.
 
-Using the new website is less difficult and more safe, most choices are obvious. 
+Using the new website is less difficult and safer, most choices are obvious. 
 
 ## Current status of the database
 
@@ -26,7 +25,7 @@ RiboDB currently contains also the rDNA if available in the genomes. In the comm
 
 ***
 
-**The riboDB DB (nov 2024) contains data from 254,984 genomes (2262 _Archaea_, 252,722 _Bacteria_) and 15,282,163 sequences corresponding to 23,858 species of _Bacteria_ and 938 of _Archaea_.**
+**The riboDB DB (July 2025) contains data from 261183 genomes (15725 Archaea, 245458 Bacteria) and 13356907 ribosomal-proteins sequences.**
 
 ***
 ## Extraction or statistic
