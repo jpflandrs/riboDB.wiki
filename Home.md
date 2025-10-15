@@ -1,4 +1,4 @@
-# Welcome to the riboDB wiki!
+# The riboDB WebSite
 
 ## Aims
 Ribosomal proteins are conserved proteins that are well suited for sequence comparison on large evolutionary scales (i.e.
