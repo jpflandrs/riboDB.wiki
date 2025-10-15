@@ -61,8 +61,8 @@ If you are looking for Bacteria only, you need to select "*Universal*" and "*Bac
 2) Genomes corresponding to Type-Strains, this qualification correspond to Type-stains of the species. But Type-stains may not be the best exemple for some species, and the quality of the genome is not guaranteed.
 When a genome is said Representative _and_ belonging to a Type-Strain, this is the best we can have.
 3) Genomes given as complete ="G". This are usually good quality genomes but the major advantage is the coverage of the whole genome.
-4) Genomes selected in the Ensembl! databank. Ensembl! is selecting the genomes to get a good representation of the geno-diversity of a species, and also check the global quality of the genomes (but this may much lower than that of Representative genomes)
-5) "D" are genomes used in GTDB
+4) Genomes selected in the [Ensembl! Bacteria](https://bacteria.ensembl.org/index.html) databank. Ensembl! Bacteria is selecting the genomes to get a good representation of the geno-diversity of a species, and also check the global quality of the genomes (but this may much lower than that of Representative genomes)
+5) "D" are genomes used in [GTDB](https://gtdb.ecogenomic.org)
 6) Chromosome (C) is of low signification (may be complete, but may be not...)
 7) Scaffold ="S" and Contig = "U"
 
