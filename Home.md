@@ -70,19 +70,19 @@ When a genome is said Representative _and_ belonging to a Type-Strain, this is t
 
 #### The QUERY
 
-Any word of fragment of word *of equal or more than 4 letters* may be used as a query
+Any word of fragment of word *of equal or more than 4 letters* may be used as a query *followed by a space*
 The query must be one-ligned ad separators are spaces (white spaces) like here:
-``Esch Staphylococcus_aureus Methanohalo`` 
-In this exemple we are looking for a given species ``Staphylococcus_aureus``(mind the "_" inside the names) or fragments of the nomenclature. This is tricky :`Ènterobacter_` is "all the species of" but `Ènterobacter` is much larger because of `Enterobacteriaceae`...
+``Esch Staphylococcus_aureus Methanohalo `` 
+In this exemple we are looking for a given species ``Staphylococcus_aureus ``(mind the "_" inside the names) or fragments of the nomenclature. This is tricky :`Ènterobacter_ ` is "all the species of" but `Ènterobacter ` is much larger because of `Enterobacteriaceae `...
 
 The query is possible with or within:
 
-1) Species name : ``Methanohalophilus_euhalobius``
-2) NCBI "GCA" or "GCF" identifyer : ``GCF_004340645``
+1) Species name : ``Methanohalophilus_euhalobius ``
+2) NCBI "GCA" or "GCF" identifyer : ``GCF_004340645 ``
 3) NCBI TaxId like ``51203``
-4) Fragments of the nomenclature hierarchy : ``Archaea-Euryarchaeota-Methanomicrobia-Methanosarcinales-Methanosarcinaceae-Methanohalophilus``
-And ``Methanosarcinales`` is a valid option, but ``Methano`` is also valid.
-Note that some research **must** include "-" : ``Burkholderia`` will also return ``Burkholderiaceae``, the solution is to  add the separator: ``Burkholderia-``.
+4) Fragments of the nomenclature hierarchy : ``Archaea-Euryarchaeota-Methanomicrobia-Methanosarcinales-Methanosarcinaceae-Methanohalophilus ``
+And ``Methanosarcinales`` is a valid option, but ``Methano `` is also valid.
+Note that some research **must** include "-" : ``Burkholderia `` will also return ``Burkholderiaceae``, the solution is to  add the separator: ``Burkholderia- ``.
 
 #### Submit 
 The process being launched, the number of remaining family to treat is shown and the table is populating (you can expand it to more than 5 during the extraction). 
