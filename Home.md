@@ -119,7 +119,7 @@ Here within the COMMENTARY line:
 4) ``GCF_003697165.2`` : NCBI unique Id for the genome
 5) ``EAS44_RS02860`` : Locus and version or contig Id and version.
 6) ``[435949..436770]``: Position in the genome (or in contig, C means complementary)
-7) ``562``: NCBI taxId
+7) ``562``: NCBI taxId (GTDB taxId looks like ``F036227325``)
 8) ``11`` :genetic code
 9) ``Bacteria~Pseudomonadota~Gammaproteobacteria~Enterobacterales~Enterobacteriaceae~Escherichia~Escherichia_coli``: Lineage_report (simplified) = Domain-Phylum-Class-Order-Family-Genus
 
