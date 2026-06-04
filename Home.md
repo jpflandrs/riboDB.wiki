@@ -25,12 +25,14 @@ RiboDB currently contains also the rDNA if available in the genomes. In the comm
 
 ***
 
-**The riboDB DB (July 2025) contains data from 261183 genomes (15725 Archaea, 245458 Bacteria) and 13356907 ribosomal-proteins sequences.**
+** The riboDB DB (June 2026) contains data from 375493 genomes belonging to 204019 species : 180475 GTDB species 23544 NCBI species. 260070 génomes have a GTDB species name versus 115423 classic NCBI species name. There are 28554 Archaea: 19470 GTDB-driven names and 9084 classic NCBI species names. Note that the species name (and taxId) are taken from GTDB because the species are well defined but the taxonomy-hierarchy follows the NCBI because the GTDB hierarchy is often faulty by construction **
 
 ***
 ## Extraction or statistic
 
 ### Extraction
+
+Uploading the Fasta sequences for huge queries may be long, very long. If you need 16S/23S/5S for all Bacteria, don't try and ask us via GitHub as the 1,299,286 sequences exceed the amount that the site accept technically.
 
 From a query we will try to extract the ribosomal proteins and/or if needed the SSUrDNA.
 
@@ -59,14 +61,15 @@ If you are looking for Bacteria only, you need to select "*Universal*" and "*Bac
 
 #### Selecting the quality-driven categories of the genomes
 
-1) Reference or Representative genomes (as defined by the NCBI): high quality of the genomes and said to be a good exemple of the genomes of the species.
-2) Genomes corresponding to Type-Strains, this qualification correspond to Type-stains of the species. But Type-stains may not be the best exemple for some species, and the quality of the genome is not guaranteed.
+1) Reference or Representative genomes (as defined by the NCBI): high quality of the genomes and said to be a good exemple of the genomes of the species (#R).
+2) Genomes corresponding to Type-Strains (#T), this qualification correspond to Type-stains of the species. But Type-stains may not be the best exemple for some species, and the quality of the genome is not guaranteed.
 When a genome is said Representative _and_ belonging to a Type-Strain, this is the best we can have.
-3) Genomes given as complete ="G". This are usually good quality genomes but the major advantage is the coverage of the whole genome.
-4) Genomes selected in the [Ensembl! Bacteria](https://bacteria.ensembl.org/index.html) databank. Ensembl! Bacteria is selecting the genomes to get a good representation of the geno-diversity of a species, and also check the global quality of the genomes (but this may much lower than that of Representative genomes)
-5) "D" are genomes used in [GTDB](https://gtdb.ecogenomic.org)
-6) Chromosome (C) is of low signification (may be complete, but may be not...)
-7) Scaffold ="S" and Contig = "U"
+3) Genomes declared as complete ="#G". This are usually good quality genomes but the major advantage is the coverage of the whole genome.
+4) Representative genomes following GTDB (#X)
+Note that other quality tags occurs in the Fasta commentaries :
+5) "#D" are genomes used in [GTDB](https://gtdb.ecogenomic.org)
+5) "#E" are genomes used in [Ensembl! Bacteria](https://debug-eg.ensembl.org/index.html)
+6) Scaffold ="S" and Contig = "U"
 
 #### The QUERY
 
@@ -90,8 +93,7 @@ A summary appears at the end of the extraction.
 
 #### Download the extracted sequences 
 Note that the extracted sequences may not conserved more than 30 minutes.
-The zipped directory is something like ``task_1736500391710_yGoNZJj9.tar.zip`` and when unzipped you get a directory ``atelier_1736368361478_g2QOgx4k`` with all the extracted families.
-Inside each sub-directory (say ``us10``) there are 4 files 
+The zipped directory (one for each family) is something like ``_home_gallica_riboDBGH_public_utilisateurs_task_1780611442316_XOW9bN9W_us5.tar.gz`` and when unzipped you get a directory ``us5`` with all the extracted sequences in 4 files 👍 
 
 1) protein sequences like ``us10_prot_uniques.fasta``, ``us10_prot_multiples.fasta``
 2) nucleic sequences like ``us10_nuc_uniques.fasta``, ``us10_nuc_multiples.fasta``
@@ -100,26 +102,28 @@ Inside each sub-directory (say ``us10``) there are 4 files
 The explaination is straightforward: when only one protein is found in a genome, it is classified as "unique" and if more than one is is put in the "multiples" category. Multiples may be paralogues, duplicated etc. No check is done.
 
 ##### the special case of rDNA
-each family sub-directory has only one files (``...nuc_uniques.fasta``) because only one rDNA from the possible multiples operons is retained on the basis of its centrality. The "unique" class is then not informative of the number of sequences in the genome. This is due to the fact that this database has been developped for the **[PkXplore web-site](https://pkxplore.univ-lyon1.fr/nucworkshop)** and available here for information.
+each family sub-directory has only one files (``...nuc_uniques.fasta``) even if there are multiple operons.
+
 ##### the riboDB fasta
 
 Typically:
 ``BEGIN COMMENTARY \n SEQUENCE`` ``BEGIN``is ``>``
-``>Escherichia_coli|K_12substr.MG1655#R#E#C~GCF_000005845.2~NC_000913.3~C[3452959..3453270]~562~11=Bacteria-Pseudomonadota-Gammaproteobacteria-Enterobacterales-Enterobacteriaceae-Escherichia
-MQNQRIRIRLKAFDHRLIDQATAEIVETAKRTGAQVRGPIPLPTRKERFTVLISPHVNKDARDQYEIRTHLRLVDIVEPTEKTVDALMRLDLAAGVDVQISLG``
+``>Escherichia_coli|ATCC11775#D#X#T#G~GCF_003697165.2~EAS44_RS02860~[435949..436770]~562~11=Bacteria~Pseudomonadota~Gammaproteobacteria~Enterobacterales~Enterobacteriaceae~Escherichia~Escherichia_coli
+MAVVKCKPTSPGRRHVVKVVNPELHKGKPFAPLLEKNSKSGGRNNNGRITTRHIGGGHKQAYRIVDFKRNKDGIPAVVERLEYDPNRSANIALVLYKDGERRYILAPKGLKAGDQIQSGVDAAIKPGNTLPMRNIPVGSTVHNVEMKPGKGGQLARSAGTYVQIVARDGAYVTLRLRSGEMRKVEADCRATLGEVGNAEHMLRVLGKAGAARWRGVRPTVRGTAMNPVDHPHGGGEGRNFGKHPVTPWGVQTKGKKTRSNKRTDKFIVRRRSK*
+``
 Here within the COMMENTARY line:
 
 1) ``Escherichia_coli`` : Species name (``Genus_species`` [``_subsp._subspecies`` or ``_pv._pathovar`` or ``_bv._biovar``])
-2) ``K_12substr.MG1655`` : Strain identifyer (collection...)
-3) ``R#E#G``: #quality#quality... the declared quality of the genomes are R (reference/representative), T (type-strain), E (in Ensembl!), G (complete genome) S (Scaffold) U (not declared or low quality) and C (chromosome)
-4) ``GCF_000005845.2`` : NCBI unique Id for the genome
-5) ``NC_000913.3`` : Locus and version or contig Id and version.
-6) ``C[3452959..3453270]``: Position in the genome (or in contig, C means complementary)
+2) ``ATCC11775`` : Strain identifyer (collection...)
+3) ``D#X#T#G``: #quality#quality... the declared quality of the genomes are X (GTDBreference), T (type-strain), D (in GTDB), G (complete genome)
+4) ``GCF_003697165.2`` : NCBI unique Id for the genome
+5) ``EAS44_RS02860`` : Locus and version or contig Id and version.
+6) ``[435949..436770]``: Position in the genome (or in contig, C means complementary)
 7) ``562``: NCBI taxId
 8) ``11`` :genetic code
-9) ``Bacteria-Pseudomonadota-Gammaproteobacteria-Enterobacterales-Enterobacteriaceae-Escherichia``: Lineage_report (simplified) = Domain-Phylum-Class-Order-Family-Genus
+9) ``Bacteria~Pseudomonadota~Gammaproteobacteria~Enterobacterales~Enterobacteriaceae~Escherichia~Escherichia_coli``: Lineage_report (simplified) = Domain-Phylum-Class-Order-Family-Genus
 
-### Statistics
+### Statistics (temporary suspended)
 
 In fact the use is similar, but instead to extract the sequences the output is a statistics of the number of selected targets for each genome found. The presence-absence matrix as a (potentially _HUGE_) .csv file is available, download it !
 But these data may be different of the __biological__ reality: the matrix content is heavily depending on the sequencing/assembly/annotation process and the marginally on the RiboDB construction process despite our efforts. 
