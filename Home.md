@@ -93,6 +93,7 @@ A summary appears at the end of the extraction.
 
 #### Download the extracted sequences 
 Note that the extracted sequences may not conserved more than 30 minutes.
+** The download is done by family, so multiple download events are occurring ! Beware that your browser accept this (or modify the settings accordingly)**
 The zipped directory (one for each family) is something like ``_home_gallica_riboDBGH_public_utilisateurs_task_1780611442316_XOW9bN9W_us5.tar.gz`` and when unzipped you get a directory ``us5`` with all the extracted sequences in 4 files 👍 
 
 1) protein sequences like ``us10_prot_uniques.fasta``, ``us10_prot_multiples.fasta``
